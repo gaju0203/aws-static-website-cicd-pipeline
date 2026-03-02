@@ -51,4 +51,4 @@ This project demonstrates a complete CI/CD pipeline for deploying a static websi
 - Company landing pages
 
 ---
-## I have uploaded all the files required to learn HTML, CSS, JavaScript, and styling in this repository. If anyone wants to build the same project, they can use this repository.
+## This repository contains all the required HTML, CSS, and JavaScript files needed to host a static website. Anyone can reuse these files to deploy their own static website.
